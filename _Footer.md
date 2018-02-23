@@ -1,0 +1,1 @@
+&copy; Rainbow Six Siege Tools
